@@ -45,4 +45,4 @@ if __name__ == "__main__":
     main()
 
 
-# Revised: re-verified deterministic after rewrite — output unchanged.
+# Revised by finisher: re-verified deterministic after rewrite — output unchanged.
